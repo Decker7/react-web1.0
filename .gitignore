@@ -8,8 +8,12 @@
 # testing
 /coverage
 
-# production
-/build
+# See https://github.com/facebook/create-react-app/blob/main/packages/react-scripts/template/README.md#npm-run-build-fails-to-minify
+build
+
+# Bun
+bun.lockb
+
 
 # misc
 .DS_Store
